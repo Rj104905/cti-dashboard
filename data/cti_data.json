@@ -1,11 +1,31 @@
 {
-  "generated_at": "2026-11-30T14:03:47.347998+00:00",
+  "generated_at": "2026-12-01T04:38:15.401441+00:00",
   "sources": {
     "cisa_kev": {
       "source": "CISA KEV",
       "description": "Known Exploited Vulnerabilities Catalog",
-      "count": 1808,
+      "count": 1810,
       "items": [
+        {
+          "id": "CVE-2026-125160",
+          "vendor": "TYPO3",
+          "product": "TYPO3 CMS",
+          "name": "TYPO3 CMS Information Disclosure Vulnerability",
+          "date_added": "2026-11-30",
+          "due_date": "2026-12-14",
+          "description": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially ",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-61500",
+          "vendor": "Rejetto",
+          "product": "HTTP File Server (HFS)",
+          "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+          "date_added": "2026-11-30",
+          "due_date": "2026-12-03",
+          "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, ",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
         {
           "id": "CVE-2026-120705",
           "vendor": "OSGeo",
@@ -235,29 +255,9 @@
           "due_date": "2026-11-21",
           "description": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
           "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-40217",
-          "vendor": "BerriAI",
-          "product": "LiteLLM",
-          "name": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
-          "date_added": "2026-11-18",
-          "due_date": "2026-12-02",
-          "description": "BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI.",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-90817",
-          "vendor": "Vanderbilt University",
-          "product": "Research Electronic Data Capture (REDCap)",
-          "name": "Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
-          "date_added": "2026-11-18",
-          "due_date": "2026-11-21",
-          "description": "Vanderbilt University Research Electronic Data Capture (REDCap) contains a code injection vulnerability which could allow an unauthenticated attacker to execute arbitrary code on the server. An attacker could exploit this via crafted HTTP requests th",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
         }
       ],
-      "last_updated": "2026-11-30T14:03:47.550249+00:00",
+      "last_updated": "2026-12-01T04:38:15.527497+00:00",
       "status": "ok"
     },
     "urlhaus": {
@@ -265,33 +265,33 @@
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://urlhaus-api.abuse.ch/v1/urls/recent/",
       "items": [],
-      "last_updated": "2026-11-30T14:03:48.099774+00:00"
+      "last_updated": "2026-12-01T04:38:16.036640+00:00"
     },
     "malwarebazaar": {
       "source": "MalwareBazaar",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://mb-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-11-30T14:03:48.605425+00:00"
+      "last_updated": "2026-12-01T04:38:16.638159+00:00"
     },
     "threatfox": {
       "source": "ThreatFox",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://threatfox-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-11-30T14:03:48.834874+00:00"
+      "last_updated": "2026-12-01T04:38:16.844300+00:00"
     },
     "feodo": {
       "source": "Feodo Tracker",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://feodotracker.abuse.ch/downloads/ipblocklist_aggressive.json",
       "items": [],
-      "last_updated": "2026-11-30T14:03:49.051589+00:00"
+      "last_updated": "2026-12-01T04:38:17.022716+00:00"
     },
     "nvd": {
       "source": "NVD CVE",
       "description": "National Vulnerability Database (NIST)",
-      "total": 433914,
+      "total": 435404,
       "items": [
         {
           "id": "CVE-1999-0095",
@@ -474,7 +474,7 @@
           "vector": ""
         }
       ],
-      "last_updated": "2026-11-30T14:03:49.533294+00:00",
+      "last_updated": "2026-12-01T04:38:17.532101+00:00",
       "status": "ok"
     },
     "otx": {
@@ -482,14 +482,14 @@
       "status": "skipped",
       "reason": "Add OTX_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-11-30T14:03:49.533367+00:00"
+      "last_updated": "2026-12-01T04:38:17.532170+00:00"
     },
     "virustotal": {
       "source": "VirusTotal",
       "status": "skipped",
       "reason": "Add VT_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-11-30T14:03:49.533371+00:00"
+      "last_updated": "2026-12-01T04:38:17.532176+00:00"
     }
   }
 }
