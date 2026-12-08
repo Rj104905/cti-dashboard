@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:39:55.775243+00:00",
+  "generated_at": "2026-12-08T14:52:53.853103+00:00",
   "sources": {
     "cisa_kev": {
       "source": "CISA KEV",
@@ -257,7 +257,7 @@
           "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
         }
       ],
-      "last_updated": "2026-12-08T03:39:55.895851+00:00",
+      "last_updated": "2026-12-08T14:52:54.084512+00:00",
       "status": "ok"
     },
     "urlhaus": {
@@ -265,33 +265,33 @@
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://urlhaus-api.abuse.ch/v1/urls/recent/",
       "items": [],
-      "last_updated": "2026-12-08T03:39:56.308919+00:00"
+      "last_updated": "2026-12-08T14:52:54.500017+00:00"
     },
     "malwarebazaar": {
       "source": "MalwareBazaar",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://mb-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-08T03:39:56.609264+00:00"
+      "last_updated": "2026-12-08T14:52:54.856991+00:00"
     },
     "threatfox": {
       "source": "ThreatFox",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://threatfox-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-08T03:39:56.857759+00:00"
+      "last_updated": "2026-12-08T14:52:55.138157+00:00"
     },
     "feodo": {
       "source": "Feodo Tracker",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://feodotracker.abuse.ch/downloads/ipblocklist_aggressive.json",
       "items": [],
-      "last_updated": "2026-12-08T03:39:57.004231+00:00"
+      "last_updated": "2026-12-08T14:52:55.285776+00:00"
     },
     "nvd": {
       "source": "NVD CVE",
       "description": "National Vulnerability Database (NIST)",
-      "total": 440332,
+      "total": 440810,
       "items": [
         {
           "id": "CVE-1999-0095",
@@ -474,7 +474,7 @@
           "vector": ""
         }
       ],
-      "last_updated": "2026-12-08T03:39:57.091821+00:00",
+      "last_updated": "2026-12-08T14:52:55.342003+00:00",
       "status": "ok"
     },
     "otx": {
@@ -482,14 +482,14 @@
       "status": "skipped",
       "reason": "Add OTX_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-08T03:39:57.091900+00:00"
+      "last_updated": "2026-12-08T14:52:55.342061+00:00"
     },
     "virustotal": {
       "source": "VirusTotal",
       "status": "skipped",
       "reason": "Add VT_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-08T03:39:57.091905+00:00"
+      "last_updated": "2026-12-08T14:52:55.342066+00:00"
     }
   }
 }
