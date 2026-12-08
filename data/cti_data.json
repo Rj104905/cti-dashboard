@@ -1,11 +1,21 @@
 {
-  "generated_at": "2026-12-07T14:21:15.153673+00:00",
+  "generated_at": "2026-12-08T03:39:55.775243+00:00",
   "sources": {
     "cisa_kev": {
       "source": "CISA KEV",
       "description": "Known Exploited Vulnerabilities Catalog",
-      "count": 1814,
+      "count": 1815,
       "items": [
+        {
+          "id": "CVE-2026-145693",
+          "vendor": "Microsoft",
+          "product": "Exchange Server",
+          "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+          "date_added": "2026-12-07",
+          "due_date": "2026-12-10",
+          "description": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute atta",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
         {
           "id": "CVE-2026-139934",
           "vendor": "Microsoft",
@@ -245,19 +255,9 @@
           "due_date": "2026-11-26",
           "description": "N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, a",
           "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-129448",
-          "vendor": "Apache",
-          "product": "Roller",
-          "name": "Apache Roller Deserialization of Untrusted Data Vulnerability",
-          "date_added": "2026-11-20",
-          "due_date": "2026-11-23",
-          "description": "Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authentication. T",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
         }
       ],
-      "last_updated": "2026-12-07T14:21:15.314768+00:00",
+      "last_updated": "2026-12-08T03:39:55.895851+00:00",
       "status": "ok"
     },
     "urlhaus": {
@@ -265,33 +265,33 @@
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://urlhaus-api.abuse.ch/v1/urls/recent/",
       "items": [],
-      "last_updated": "2026-12-07T14:21:15.636493+00:00"
+      "last_updated": "2026-12-08T03:39:56.308919+00:00"
     },
     "malwarebazaar": {
       "source": "MalwareBazaar",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://mb-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-07T14:21:15.956285+00:00"
+      "last_updated": "2026-12-08T03:39:56.609264+00:00"
     },
     "threatfox": {
       "source": "ThreatFox",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://threatfox-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-07T14:21:16.454910+00:00"
+      "last_updated": "2026-12-08T03:39:56.857759+00:00"
     },
     "feodo": {
       "source": "Feodo Tracker",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://feodotracker.abuse.ch/downloads/ipblocklist_aggressive.json",
       "items": [],
-      "last_updated": "2026-12-07T14:21:16.601239+00:00"
+      "last_updated": "2026-12-08T03:39:57.004231+00:00"
     },
     "nvd": {
       "source": "NVD CVE",
       "description": "National Vulnerability Database (NIST)",
-      "total": 439995,
+      "total": 440332,
       "items": [
         {
           "id": "CVE-1999-0095",
@@ -474,7 +474,7 @@
           "vector": ""
         }
       ],
-      "last_updated": "2026-12-07T14:21:16.717984+00:00",
+      "last_updated": "2026-12-08T03:39:57.091821+00:00",
       "status": "ok"
     },
     "otx": {
@@ -482,14 +482,14 @@
       "status": "skipped",
       "reason": "Add OTX_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-07T14:21:16.718097+00:00"
+      "last_updated": "2026-12-08T03:39:57.091900+00:00"
     },
     "virustotal": {
       "source": "VirusTotal",
       "status": "skipped",
       "reason": "Add VT_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-07T14:21:16.718103+00:00"
+      "last_updated": "2026-12-08T03:39:57.091905+00:00"
     }
   }
 }
