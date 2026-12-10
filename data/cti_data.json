@@ -1,11 +1,71 @@
 {
-  "generated_at": "2026-12-09T12:40:43.686144+00:00",
+  "generated_at": "2026-12-10T03:36:58.252173+00:00",
   "sources": {
     "cisa_kev": {
       "source": "CISA KEV",
       "description": "Known Exploited Vulnerabilities Catalog",
-      "count": 1815,
+      "count": 1821,
       "items": [
+        {
+          "id": "CVE-2026-23871",
+          "vendor": "Meta Platforms",
+          "product": "WhatsApp",
+          "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+          "date_added": "2026-12-09",
+          "due_date": "2026-12-23",
+          "description": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply mes",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-52910",
+          "vendor": "Linux",
+          "product": "Kernel",
+          "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+          "date_added": "2026-12-09",
+          "due_date": "2026-12-12",
+          "description": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An at",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-142748",
+          "vendor": "Microsoft",
+          "product": ".NET Framework",
+          "name": "Microsoft .NET Framework Code Injection Vulnerability",
+          "date_added": "2026-12-09",
+          "due_date": "2026-12-12",
+          "description": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected applicat",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-145717",
+          "vendor": "F5",
+          "product": "BIG-IP APM",
+          "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+          "date_added": "2026-12-09",
+          "due_date": "2026-12-12",
+          "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote at",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-144435",
+          "vendor": "F5",
+          "product": "AI Guardrails and Red Team",
+          "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+          "date_added": "2026-12-09",
+          "due_date": "2026-12-23",
+          "description": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access m",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-131530",
+          "vendor": "Cisco",
+          "product": "Secure Email Gateway",
+          "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+          "date_added": "2026-12-09",
+          "due_date": "2026-12-12",
+          "description": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a cr",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
         {
           "id": "CVE-2026-145693",
           "vendor": "Microsoft",
@@ -195,69 +255,9 @@
           "due_date": "2026-11-28",
           "description": "Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content.",
           "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-133323",
-          "vendor": "Mitel",
-          "product": "MiCollab",
-          "name": "Mitel MiCollab OS Command Injection Vulnerability",
-          "date_added": "2026-11-25",
-          "due_date": "2026-11-28",
-          "description": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitr",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-132224",
-          "vendor": "Optimizely",
-          "product": "Web Experimentation",
-          "name": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
-          "date_added": "2026-11-24",
-          "due_date": "2026-11-27",
-          "description": "Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploitation can",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-131914",
-          "vendor": "Idunno",
-          "product": "AntiCsrf",
-          "name": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
-          "date_added": "2026-11-24",
-          "due_date": "2026-11-27",
-          "description": "Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). ",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-132165",
-          "vendor": "Drupal",
-          "product": "Core",
-          "name": "Drupal Core Remote Code Execution Vulnerability",
-          "date_added": "2026-11-24",
-          "due_date": "2026-11-27",
-          "description": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to at",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-133968",
-          "vendor": "Project MONAI",
-          "product": "MONAI Label",
-          "name": "Project MONAI MONAI Label Path Traversal Vulnerability",
-          "date_added": "2026-11-23",
-          "due_date": "2026-11-26",
-          "description": "Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution.",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-134624",
-          "vendor": "N-able",
-          "product": "MailAssure",
-          "name": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
-          "date_added": "2026-11-23",
-          "due_date": "2026-11-26",
-          "description": "N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, a",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
         }
       ],
-      "last_updated": "2026-12-09T12:40:43.851072+00:00",
+      "last_updated": "2026-12-10T03:36:58.376726+00:00",
       "status": "ok"
     },
     "urlhaus": {
@@ -265,33 +265,33 @@
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://urlhaus-api.abuse.ch/v1/urls/recent/",
       "items": [],
-      "last_updated": "2026-12-09T12:40:44.310738+00:00"
+      "last_updated": "2026-12-10T03:36:58.721554+00:00"
     },
     "malwarebazaar": {
       "source": "MalwareBazaar",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://mb-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-09T12:40:44.787189+00:00"
+      "last_updated": "2026-12-10T03:36:59.180308+00:00"
     },
     "threatfox": {
       "source": "ThreatFox",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://threatfox-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-09T12:40:45.017191+00:00"
+      "last_updated": "2026-12-10T03:36:59.403433+00:00"
     },
     "feodo": {
       "source": "Feodo Tracker",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://feodotracker.abuse.ch/downloads/ipblocklist_aggressive.json",
       "items": [],
-      "last_updated": "2026-12-09T12:40:45.199029+00:00"
+      "last_updated": "2026-12-10T03:36:59.618523+00:00"
     },
     "nvd": {
       "source": "NVD CVE",
       "description": "National Vulnerability Database (NIST)",
-      "total": 442712,
+      "total": 444203,
       "items": [
         {
           "id": "CVE-1999-0095",
@@ -474,7 +474,7 @@
           "vector": ""
         }
       ],
-      "last_updated": "2026-12-09T12:40:45.324445+00:00",
+      "last_updated": "2026-12-10T03:36:59.679584+00:00",
       "status": "ok"
     },
     "otx": {
@@ -482,14 +482,14 @@
       "status": "skipped",
       "reason": "Add OTX_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-09T12:40:45.324516+00:00"
+      "last_updated": "2026-12-10T03:36:59.679652+00:00"
     },
     "virustotal": {
       "source": "VirusTotal",
       "status": "skipped",
       "reason": "Add VT_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-09T12:40:45.324520+00:00"
+      "last_updated": "2026-12-10T03:36:59.679657+00:00"
     }
   }
 }
