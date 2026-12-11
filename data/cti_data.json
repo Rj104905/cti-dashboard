@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T18:53:50.381638+00:00",
+  "generated_at": "2026-12-11T09:28:43.466185+00:00",
   "sources": {
     "cisa_kev": {
       "source": "CISA KEV",
       "description": "Known Exploited Vulnerabilities Catalog",
-      "count": 1824,
+      "count": 1825,
       "items": [
         {
           "id": "CVE-2026-136858",
@@ -34,6 +34,16 @@
           "date_added": "2026-12-10",
           "due_date": "2026-12-24",
           "description": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized reque",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-105519",
+          "vendor": "Microsoft",
+          "product": "Windows",
+          "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+          "date_added": "2026-12-10",
+          "due_date": "2026-12-13",
+          "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application t",
           "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
         },
         {
@@ -245,19 +255,9 @@
           "due_date": "2026-11-28",
           "description": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.",
           "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-133324",
-          "vendor": "Mitel",
-          "product": "MiCollab",
-          "name": "Mitel MiCollab Not Failing Securely Vulnerability",
-          "date_added": "2026-11-25",
-          "due_date": "2026-11-28",
-          "description": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
         }
       ],
-      "last_updated": "2026-12-10T18:53:50.509979+00:00",
+      "last_updated": "2026-12-11T09:28:43.725722+00:00",
       "status": "ok"
     },
     "urlhaus": {
@@ -265,33 +265,33 @@
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://urlhaus-api.abuse.ch/v1/urls/recent/",
       "items": [],
-      "last_updated": "2026-12-10T18:53:51.010253+00:00"
+      "last_updated": "2026-12-11T09:28:44.181472+00:00"
     },
     "malwarebazaar": {
       "source": "MalwareBazaar",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://mb-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-10T18:53:51.522526+00:00"
+      "last_updated": "2026-12-11T09:28:44.645312+00:00"
     },
     "threatfox": {
       "source": "ThreatFox",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://threatfox-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-10T18:53:51.738793+00:00"
+      "last_updated": "2026-12-11T09:28:44.846679+00:00"
     },
     "feodo": {
       "source": "Feodo Tracker",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://feodotracker.abuse.ch/downloads/ipblocklist_aggressive.json",
       "items": [],
-      "last_updated": "2026-12-10T18:53:51.948149+00:00"
+      "last_updated": "2026-12-11T09:28:45.071149+00:00"
     },
     "nvd": {
       "source": "NVD CVE",
       "description": "National Vulnerability Database (NIST)",
-      "total": 444776,
+      "total": 445128,
       "items": [
         {
           "id": "CVE-1999-0095",
@@ -474,7 +474,7 @@
           "vector": ""
         }
       ],
-      "last_updated": "2026-12-10T18:54:07.244345+00:00",
+      "last_updated": "2026-12-11T09:28:45.469882+00:00",
       "status": "ok"
     },
     "otx": {
@@ -482,14 +482,14 @@
       "status": "skipped",
       "reason": "Add OTX_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-10T18:54:07.244440+00:00"
+      "last_updated": "2026-12-11T09:28:45.469943+00:00"
     },
     "virustotal": {
       "source": "VirusTotal",
       "status": "skipped",
       "reason": "Add VT_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-10T18:54:07.244447+00:00"
+      "last_updated": "2026-12-11T09:28:45.469947+00:00"
     }
   }
 }
