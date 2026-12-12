@@ -1,11 +1,21 @@
 {
-  "generated_at": "2026-12-11T09:28:43.466185+00:00",
+  "generated_at": "2026-12-12T02:41:51.481725+00:00",
   "sources": {
     "cisa_kev": {
       "source": "CISA KEV",
       "description": "Known Exploited Vulnerabilities Catalog",
-      "count": 1825,
+      "count": 1826,
       "items": [
+        {
+          "id": "CVE-2026-140097",
+          "vendor": "Vite",
+          "product": "Vite",
+          "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+          "date_added": "2026-12-11",
+          "due_date": "2026-12-14",
+          "description": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
         {
           "id": "CVE-2026-136858",
           "vendor": "JetBrains",
@@ -245,19 +255,9 @@
           "due_date": "2026-11-28",
           "description": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface.",
           "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2023-25915",
-          "vendor": "Danfoss",
-          "product": "AK-SM 800A Series",
-          "name": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
-          "date_added": "2026-11-25",
-          "due_date": "2026-11-28",
-          "description": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
         }
       ],
-      "last_updated": "2026-12-11T09:28:43.725722+00:00",
+      "last_updated": "2026-12-12T02:41:51.576974+00:00",
       "status": "ok"
     },
     "urlhaus": {
@@ -265,33 +265,33 @@
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://urlhaus-api.abuse.ch/v1/urls/recent/",
       "items": [],
-      "last_updated": "2026-12-11T09:28:44.181472+00:00"
+      "last_updated": "2026-12-12T02:41:51.889802+00:00"
     },
     "malwarebazaar": {
       "source": "MalwareBazaar",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://mb-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-11T09:28:44.645312+00:00"
+      "last_updated": "2026-12-12T02:41:52.188177+00:00"
     },
     "threatfox": {
       "source": "ThreatFox",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://threatfox-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-11T09:28:44.846679+00:00"
+      "last_updated": "2026-12-12T02:41:52.332273+00:00"
     },
     "feodo": {
       "source": "Feodo Tracker",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://feodotracker.abuse.ch/downloads/ipblocklist_aggressive.json",
       "items": [],
-      "last_updated": "2026-12-11T09:28:45.071149+00:00"
+      "last_updated": "2026-12-12T02:41:52.448395+00:00"
     },
     "nvd": {
       "source": "NVD CVE",
       "description": "National Vulnerability Database (NIST)",
-      "total": 445128,
+      "total": 445459,
       "items": [
         {
           "id": "CVE-1999-0095",
@@ -474,7 +474,7 @@
           "vector": ""
         }
       ],
-      "last_updated": "2026-12-11T09:28:45.469882+00:00",
+      "last_updated": "2026-12-12T02:41:52.531936+00:00",
       "status": "ok"
     },
     "otx": {
@@ -482,14 +482,14 @@
       "status": "skipped",
       "reason": "Add OTX_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-11T09:28:45.469943+00:00"
+      "last_updated": "2026-12-12T02:41:52.532039+00:00"
     },
     "virustotal": {
       "source": "VirusTotal",
       "status": "skipped",
       "reason": "Add VT_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-11T09:28:45.469947+00:00"
+      "last_updated": "2026-12-12T02:41:52.532045+00:00"
     }
   }
 }
