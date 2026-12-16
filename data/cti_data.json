@@ -1,11 +1,31 @@
 {
-  "generated_at": "2026-12-15T07:35:11.436096+00:00",
+  "generated_at": "2026-12-16T03:09:50.725097+00:00",
   "sources": {
     "cisa_kev": {
       "source": "CISA KEV",
       "description": "Known Exploited Vulnerabilities Catalog",
-      "count": 1826,
+      "count": 1828,
       "items": [
+        {
+          "id": "CVE-2026-142119",
+          "vendor": "ONLYOFFICE",
+          "product": "Workspace",
+          "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+          "date_added": "2026-12-15",
+          "due_date": "2026-12-18",
+          "description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-123903",
+          "vendor": "Broadcom",
+          "product": "VMware vCenter Server",
+          "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+          "date_added": "2026-12-15",
+          "due_date": "2026-12-18",
+          "description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized pr",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
         {
           "id": "CVE-2026-140097",
           "vendor": "Vite",
@@ -235,29 +255,9 @@
           "due_date": "2026-11-28",
           "description": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authenticati",
           "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2025-41450",
-          "vendor": "Danfoss",
-          "product": "AK-SM 800A Series",
-          "name": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
-          "date_added": "2026-11-25",
-          "due_date": "2026-12-09",
-          "description": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names.",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2023-25914",
-          "vendor": "Danfoss",
-          "product": "AK-SM 800A Series",
-          "name": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
-          "date_added": "2026-11-25",
-          "due_date": "2026-11-28",
-          "description": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface.",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
         }
       ],
-      "last_updated": "2026-12-15T07:35:11.538649+00:00",
+      "last_updated": "2026-12-16T03:09:50.846839+00:00",
       "status": "ok"
     },
     "urlhaus": {
@@ -265,33 +265,33 @@
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://urlhaus-api.abuse.ch/v1/urls/recent/",
       "items": [],
-      "last_updated": "2026-12-15T07:35:12.162535+00:00"
+      "last_updated": "2026-12-16T03:09:51.492056+00:00"
     },
     "malwarebazaar": {
       "source": "MalwareBazaar",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://mb-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-15T07:35:12.560770+00:00"
+      "last_updated": "2026-12-16T03:09:52.092174+00:00"
     },
     "threatfox": {
       "source": "ThreatFox",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://threatfox-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-15T07:35:12.895982+00:00"
+      "last_updated": "2026-12-16T03:09:52.273877+00:00"
     },
     "feodo": {
       "source": "Feodo Tracker",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://feodotracker.abuse.ch/downloads/ipblocklist_aggressive.json",
       "items": [],
-      "last_updated": "2026-12-15T07:35:13.059811+00:00"
+      "last_updated": "2026-12-16T03:09:52.627609+00:00"
     },
     "nvd": {
       "source": "NVD CVE",
       "description": "National Vulnerability Database (NIST)",
-      "total": 446760,
+      "total": 447737,
       "items": [
         {
           "id": "CVE-1999-0095",
@@ -474,7 +474,7 @@
           "vector": ""
         }
       ],
-      "last_updated": "2026-12-15T07:35:13.158007+00:00",
+      "last_updated": "2026-12-16T03:09:53.068184+00:00",
       "status": "ok"
     },
     "otx": {
@@ -482,14 +482,14 @@
       "status": "skipped",
       "reason": "Add OTX_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-15T07:35:13.158087+00:00"
+      "last_updated": "2026-12-16T03:09:53.068255+00:00"
     },
     "virustotal": {
       "source": "VirusTotal",
       "status": "skipped",
       "reason": "Add VT_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-15T07:35:13.158092+00:00"
+      "last_updated": "2026-12-16T03:09:53.068260+00:00"
     }
   }
 }
