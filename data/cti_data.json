@@ -1,11 +1,31 @@
 {
-  "generated_at": "2026-12-17T15:21:52.585367+00:00",
+  "generated_at": "2026-12-17T19:49:49.448492+00:00",
   "sources": {
     "cisa_kev": {
       "source": "CISA KEV",
       "description": "Known Exploited Vulnerabilities Catalog",
-      "count": 1850,
+      "count": 1852,
       "items": [
+        {
+          "id": "CVE-2026-151754",
+          "vendor": "Barracuda Networks",
+          "product": "Email Security Gateway (ESG)",
+          "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+          "date_added": "2026-12-17",
+          "due_date": "2026-12-20",
+          "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result i",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-154269",
+          "vendor": "Drupal",
+          "product": "Core",
+          "name": "Drupal Core Missing Authorization Vulnerability",
+          "date_added": "2026-12-17",
+          "due_date": "2026-12-20",
+          "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and ",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
         {
           "id": "CVE-2022-32793",
           "vendor": "Apple",
@@ -235,29 +255,9 @@
           "due_date": "2026-12-18",
           "description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote",
           "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-123903",
-          "vendor": "Broadcom",
-          "product": "VMware vCenter Server",
-          "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-          "date_added": "2026-12-15",
-          "due_date": "2026-12-18",
-          "description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized pr",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-140097",
-          "vendor": "Vite",
-          "product": "Vite",
-          "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
-          "date_added": "2026-12-11",
-          "due_date": "2026-12-14",
-          "description": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
         }
       ],
-      "last_updated": "2026-12-17T15:21:52.795035+00:00",
+      "last_updated": "2026-12-17T19:49:49.740836+00:00",
       "status": "ok"
     },
     "urlhaus": {
@@ -265,33 +265,33 @@
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://urlhaus-api.abuse.ch/v1/urls/recent/",
       "items": [],
-      "last_updated": "2026-12-17T15:21:53.399360+00:00"
+      "last_updated": "2026-12-17T19:49:50.326908+00:00"
     },
     "malwarebazaar": {
       "source": "MalwareBazaar",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://mb-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-17T15:21:53.888197+00:00"
+      "last_updated": "2026-12-17T19:49:50.850045+00:00"
     },
     "threatfox": {
       "source": "ThreatFox",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://threatfox-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-17T15:21:54.104219+00:00"
+      "last_updated": "2026-12-17T19:49:50.993525+00:00"
     },
     "feodo": {
       "source": "Feodo Tracker",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://feodotracker.abuse.ch/downloads/ipblocklist_aggressive.json",
       "items": [],
-      "last_updated": "2026-12-17T15:21:54.311782+00:00"
+      "last_updated": "2026-12-17T19:49:51.141235+00:00"
     },
     "nvd": {
       "source": "NVD CVE",
       "description": "National Vulnerability Database (NIST)",
-      "total": 448820,
+      "total": 449479,
       "items": [
         {
           "id": "CVE-1999-0095",
@@ -474,7 +474,7 @@
           "vector": ""
         }
       ],
-      "last_updated": "2026-12-17T15:21:56.138363+00:00",
+      "last_updated": "2026-12-17T19:49:51.368734+00:00",
       "status": "ok"
     },
     "otx": {
@@ -482,14 +482,14 @@
       "status": "skipped",
       "reason": "Add OTX_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-17T15:21:56.138443+00:00"
+      "last_updated": "2026-12-17T19:49:51.368818+00:00"
     },
     "virustotal": {
       "source": "VirusTotal",
       "status": "skipped",
       "reason": "Add VT_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-17T15:21:56.138447+00:00"
+      "last_updated": "2026-12-17T19:49:51.368824+00:00"
     }
   }
 }
