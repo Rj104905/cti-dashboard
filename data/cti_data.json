@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17T19:49:49.448492+00:00",
+  "generated_at": "2026-12-17T23:12:53.062802+00:00",
   "sources": {
     "cisa_kev": {
       "source": "CISA KEV",
       "description": "Known Exploited Vulnerabilities Catalog",
-      "count": 1852,
+      "count": 1853,
       "items": [
         {
           "id": "CVE-2026-151754",
@@ -24,6 +24,16 @@
           "date_added": "2026-12-17",
           "due_date": "2026-12-20",
           "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and ",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-133146",
+          "vendor": "Ping Identity",
+          "product": "PingAM",
+          "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+          "date_added": "2026-12-17",
+          "due_date": "2026-12-20",
+          "description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened",
           "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
         },
         {
@@ -245,19 +255,9 @@
           "due_date": "2026-12-19",
           "description": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
           "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-142119",
-          "vendor": "ONLYOFFICE",
-          "product": "Workspace",
-          "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-          "date_added": "2026-12-15",
-          "due_date": "2026-12-18",
-          "description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
         }
       ],
-      "last_updated": "2026-12-17T19:49:49.740836+00:00",
+      "last_updated": "2026-12-17T23:12:53.196823+00:00",
       "status": "ok"
     },
     "urlhaus": {
@@ -265,33 +265,33 @@
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://urlhaus-api.abuse.ch/v1/urls/recent/",
       "items": [],
-      "last_updated": "2026-12-17T19:49:50.326908+00:00"
+      "last_updated": "2026-12-17T23:12:53.721104+00:00"
     },
     "malwarebazaar": {
       "source": "MalwareBazaar",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://mb-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-17T19:49:50.850045+00:00"
+      "last_updated": "2026-12-17T23:12:54.187366+00:00"
     },
     "threatfox": {
       "source": "ThreatFox",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://threatfox-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-17T19:49:50.993525+00:00"
+      "last_updated": "2026-12-17T23:12:54.660049+00:00"
     },
     "feodo": {
       "source": "Feodo Tracker",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://feodotracker.abuse.ch/downloads/ipblocklist_aggressive.json",
       "items": [],
-      "last_updated": "2026-12-17T19:49:51.141235+00:00"
+      "last_updated": "2026-12-17T23:12:54.881709+00:00"
     },
     "nvd": {
       "source": "NVD CVE",
       "description": "National Vulnerability Database (NIST)",
-      "total": 449479,
+      "total": 449569,
       "items": [
         {
           "id": "CVE-1999-0095",
@@ -474,7 +474,7 @@
           "vector": ""
         }
       ],
-      "last_updated": "2026-12-17T19:49:51.368734+00:00",
+      "last_updated": "2026-12-17T23:12:55.048540+00:00",
       "status": "ok"
     },
     "otx": {
@@ -482,14 +482,14 @@
       "status": "skipped",
       "reason": "Add OTX_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-17T19:49:51.368818+00:00"
+      "last_updated": "2026-12-17T23:12:55.048622+00:00"
     },
     "virustotal": {
       "source": "VirusTotal",
       "status": "skipped",
       "reason": "Add VT_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-17T19:49:51.368824+00:00"
+      "last_updated": "2026-12-17T23:12:55.048628+00:00"
     }
   }
 }
