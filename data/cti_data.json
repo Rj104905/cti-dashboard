@@ -1,11 +1,111 @@
 {
-  "generated_at": "2026-12-18T19:52:55.085923+00:00",
+  "generated_at": "2026-12-18T23:12:28.893077+00:00",
   "sources": {
     "cisa_kev": {
       "source": "CISA KEV",
       "description": "Known Exploited Vulnerabilities Catalog",
-      "count": 1853,
+      "count": 1861,
       "items": [
+        {
+          "id": "CVE-2026-152070",
+          "vendor": "Acronis",
+          "product": "Acronis Backup",
+          "name": "Acronis Backup Improper Authorization Vulnerability",
+          "date_added": "2026-12-18",
+          "due_date": "2027-01-01",
+          "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-152079",
+          "vendor": "Acronis",
+          "product": "Acronis Backup",
+          "name": "Acronis Backup OS Command Injection Vulnerability",
+          "date_added": "2026-12-18",
+          "due_date": "2027-01-01",
+          "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-146888",
+          "vendor": "Mitel",
+          "product": "MiCollab",
+          "name": "Mitel MiCollab OS Command Injection Vulnerability",
+          "date_added": "2026-12-18",
+          "due_date": "2026-12-21",
+          "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-146879",
+          "vendor": "Mitel",
+          "product": "MiCollab",
+          "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+          "date_added": "2026-12-18",
+          "due_date": "2026-12-21",
+          "description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedd",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-146868",
+          "vendor": "Mitel",
+          "product": "MiCollab and MiVoice",
+          "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+          "date_added": "2026-12-18",
+          "due_date": "2026-12-21",
+          "description": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a s",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-146859",
+          "vendor": "Mitel",
+          "product": "MiCollab",
+          "name": "Mitel MiCollab OS Command Injection Vulnerability",
+          "date_added": "2026-12-18",
+          "due_date": "2026-12-21",
+          "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context o",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-146857",
+          "vendor": "Mitel",
+          "product": "MiCollab",
+          "name": "Mitel MiCollab SQL Injection Vulnerability",
+          "date_added": "2026-12-18",
+          "due_date": "2026-12-21",
+          "description": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient inpu",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-155117",
+          "vendor": "Mitel",
+          "product": "MiCollab",
+          "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+          "date_added": "2026-12-18",
+          "due_date": "2026-12-21",
+          "description": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of exte",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-155111",
+          "vendor": "Mitel",
+          "product": "MiCollab",
+          "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+          "date_added": "2026-12-18",
+          "due_date": "2026-12-21",
+          "description": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an ins",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-155112",
+          "vendor": "Mitel",
+          "product": "MiCollab",
+          "name": "Mitel MiCollab OS Command Injection Vulnerability",
+          "date_added": "2026-12-18",
+          "due_date": "2026-12-21",
+          "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient param",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
         {
           "id": "CVE-2026-151754",
           "vendor": "Barracuda Networks",
@@ -155,109 +255,9 @@
           "due_date": "2026-12-30",
           "description": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the ",
           "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2025-4388",
-          "vendor": "Liferay",
-          "product": "Portal and DXP",
-          "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-          "date_added": "2026-12-16",
-          "due_date": "2026-12-19",
-          "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user\u2019s browser.",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2025-46337",
-          "vendor": "ADOdb",
-          "product": "ADOdb",
-          "name": "ADOdb SQL Injection Vulnerability",
-          "date_added": "2026-12-16",
-          "due_date": "2026-12-19",
-          "description": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2024-38474",
-          "vendor": "Apache",
-          "product": "HTTP Server",
-          "name": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
-          "date_added": "2026-12-16",
-          "due_date": "2026-12-19",
-          "description": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose ",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2024-25608",
-          "vendor": "Liferay",
-          "product": "Portal and DXP",
-          "name": "Liferay Portal and DXP Open Redirect Vulnerability",
-          "date_added": "2026-12-16",
-          "due_date": "2026-12-30",
-          "description": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2024-37152",
-          "vendor": "Argo Project",
-          "product": "Argo CD",
-          "name": "Argo Project Argo CD Improper Authentication Vulnerability",
-          "date_added": "2026-12-16",
-          "due_date": "2026-12-19",
-          "description": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern sett",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2023-45648",
-          "vendor": "Apache",
-          "product": "Tomcat",
-          "name": "Apache Tomcat Improper Input Validation Vulnerability",
-          "date_added": "2026-12-16",
-          "due_date": "2026-12-19",
-          "description": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as mult",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2022-0342",
-          "vendor": "Zyxel",
-          "product": "Multiple Firewalls",
-          "name": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-          "date_added": "2026-12-16",
-          "due_date": "2026-12-19",
-          "description": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-142383",
-          "vendor": "Fortinet",
-          "product": "FortiWeb",
-          "name": "Fortinet FortiWeb Path Traversal Vulnerability",
-          "date_added": "2026-12-16",
-          "due_date": "2026-12-19",
-          "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-131524",
-          "vendor": "Cisco",
-          "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
-          "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-          "date_added": "2026-12-16",
-          "due_date": "2026-12-19",
-          "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-145705",
-          "vendor": "Microsoft",
-          "product": "Windows",
-          "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
-          "date_added": "2026-12-16",
-          "due_date": "2026-12-19",
-          "description": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
         }
       ],
-      "last_updated": "2026-12-18T19:52:55.196607+00:00",
+      "last_updated": "2026-12-18T23:12:29.053666+00:00",
       "status": "ok"
     },
     "urlhaus": {
@@ -265,33 +265,33 @@
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://urlhaus-api.abuse.ch/v1/urls/recent/",
       "items": [],
-      "last_updated": "2026-12-18T19:52:55.602101+00:00"
+      "last_updated": "2026-12-18T23:12:29.433342+00:00"
     },
     "malwarebazaar": {
       "source": "MalwareBazaar",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://mb-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-18T19:52:55.941470+00:00"
+      "last_updated": "2026-12-18T23:12:29.760007+00:00"
     },
     "threatfox": {
       "source": "ThreatFox",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://threatfox-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-18T19:52:56.080213+00:00"
+      "last_updated": "2026-12-18T23:12:29.909287+00:00"
     },
     "feodo": {
       "source": "Feodo Tracker",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://feodotracker.abuse.ch/downloads/ipblocklist_aggressive.json",
       "items": [],
-      "last_updated": "2026-12-18T19:52:56.140126+00:00"
+      "last_updated": "2026-12-18T23:12:30.033044+00:00"
     },
     "nvd": {
       "source": "NVD CVE",
       "description": "National Vulnerability Database (NIST)",
-      "total": 450115,
+      "total": 450196,
       "items": [
         {
           "id": "CVE-1999-0095",
@@ -474,7 +474,7 @@
           "vector": ""
         }
       ],
-      "last_updated": "2026-12-18T19:52:56.241121+00:00",
+      "last_updated": "2026-12-18T23:12:30.112470+00:00",
       "status": "ok"
     },
     "otx": {
@@ -482,14 +482,14 @@
       "status": "skipped",
       "reason": "Add OTX_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-18T19:52:56.241206+00:00"
+      "last_updated": "2026-12-18T23:12:30.112542+00:00"
     },
     "virustotal": {
       "source": "VirusTotal",
       "status": "skipped",
       "reason": "Add VT_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-18T19:52:56.241211+00:00"
+      "last_updated": "2026-12-18T23:12:30.112547+00:00"
     }
   }
 }
