@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:45:16.240081+00:00",
+  "generated_at": "2026-12-22T17:41:47.382354+00:00",
   "sources": {
     "cisa_kev": {
       "source": "CISA KEV",
@@ -13,7 +13,7 @@
           "name": "Acronis Backup Improper Authorization Vulnerability",
           "date_added": "2026-12-18",
           "due_date": "2027-01-01",
-          "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+          "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
           "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
         },
         {
@@ -184,7 +184,7 @@
           "date_added": "2026-12-16",
           "due_date": "2026-12-19",
           "description": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected applicati",
-          "action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable."
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
         },
         {
           "id": "CVE-2026-86934",
@@ -257,7 +257,7 @@
           "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
         }
       ],
-      "last_updated": "2026-12-22T10:45:16.350551+00:00",
+      "last_updated": "2026-12-22T17:41:47.580136+00:00",
       "status": "ok"
     },
     "urlhaus": {
@@ -265,33 +265,33 @@
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://urlhaus-api.abuse.ch/v1/urls/recent/",
       "items": [],
-      "last_updated": "2026-12-22T10:45:16.803771+00:00"
+      "last_updated": "2026-12-22T17:41:48.113057+00:00"
     },
     "malwarebazaar": {
       "source": "MalwareBazaar",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://mb-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-22T10:45:17.120758+00:00"
+      "last_updated": "2026-12-22T17:41:48.611473+00:00"
     },
     "threatfox": {
       "source": "ThreatFox",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://threatfox-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-22T10:45:17.528601+00:00"
+      "last_updated": "2026-12-22T17:41:48.795835+00:00"
     },
     "feodo": {
       "source": "Feodo Tracker",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://feodotracker.abuse.ch/downloads/ipblocklist_aggressive.json",
       "items": [],
-      "last_updated": "2026-12-22T10:45:17.769174+00:00"
+      "last_updated": "2026-12-22T17:41:49.016359+00:00"
     },
     "nvd": {
       "source": "NVD CVE",
       "description": "National Vulnerability Database (NIST)",
-      "total": 451523,
+      "total": 452485,
       "items": [
         {
           "id": "CVE-1999-0095",
@@ -474,7 +474,7 @@
           "vector": ""
         }
       ],
-      "last_updated": "2026-12-22T10:45:17.906443+00:00",
+      "last_updated": "2026-12-22T17:41:49.273589+00:00",
       "status": "ok"
     },
     "otx": {
@@ -482,14 +482,14 @@
       "status": "skipped",
       "reason": "Add OTX_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-22T10:45:17.906521+00:00"
+      "last_updated": "2026-12-22T17:41:49.273654+00:00"
     },
     "virustotal": {
       "source": "VirusTotal",
       "status": "skipped",
       "reason": "Add VT_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-22T10:45:17.906526+00:00"
+      "last_updated": "2026-12-22T17:41:49.273659+00:00"
     }
   }
 }
