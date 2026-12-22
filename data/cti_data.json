@@ -1,11 +1,31 @@
 {
-  "generated_at": "2026-12-22T17:41:47.382354+00:00",
+  "generated_at": "2026-12-22T22:26:26.219588+00:00",
   "sources": {
     "cisa_kev": {
       "source": "CISA KEV",
       "description": "Known Exploited Vulnerabilities Catalog",
-      "count": 1861,
+      "count": 1863,
       "items": [
+        {
+          "id": "CVE-2026-138442",
+          "vendor": "ServiceNow",
+          "product": "ServiceNow AI Platform",
+          "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+          "date_added": "2026-12-22",
+          "due_date": "2026-12-25",
+          "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (\u201cunsafe reflection\u201d) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an a",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-145459",
+          "vendor": "Apple",
+          "product": "iOS and iPadOS",
+          "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+          "date_added": "2026-12-22",
+          "due_date": "2026-12-25",
+          "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
         {
           "id": "CVE-2026-152070",
           "vendor": "Acronis",
@@ -235,29 +255,9 @@
           "due_date": "2026-12-30",
           "description": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
           "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2025-4576",
-          "vendor": "Liferay",
-          "product": "Portal and DXP",
-          "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-          "date_added": "2026-12-16",
-          "due_date": "2026-12-19",
-          "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry\u2019s cover image caption. The script could execute in",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2025-4123",
-          "vendor": "Grafana",
-          "product": "Grafana",
-          "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-          "date_added": "2026-12-16",
-          "due_date": "2026-12-30",
-          "description": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the ",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
         }
       ],
-      "last_updated": "2026-12-22T17:41:47.580136+00:00",
+      "last_updated": "2026-12-22T22:26:26.355227+00:00",
       "status": "ok"
     },
     "urlhaus": {
@@ -265,33 +265,33 @@
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://urlhaus-api.abuse.ch/v1/urls/recent/",
       "items": [],
-      "last_updated": "2026-12-22T17:41:48.113057+00:00"
+      "last_updated": "2026-12-22T22:26:26.692604+00:00"
     },
     "malwarebazaar": {
       "source": "MalwareBazaar",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://mb-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-22T17:41:48.611473+00:00"
+      "last_updated": "2026-12-22T22:26:26.827257+00:00"
     },
     "threatfox": {
       "source": "ThreatFox",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://threatfox-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-22T17:41:48.795835+00:00"
+      "last_updated": "2026-12-22T22:26:27.063040+00:00"
     },
     "feodo": {
       "source": "Feodo Tracker",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://feodotracker.abuse.ch/downloads/ipblocklist_aggressive.json",
       "items": [],
-      "last_updated": "2026-12-22T17:41:49.016359+00:00"
+      "last_updated": "2026-12-22T22:26:27.218558+00:00"
     },
     "nvd": {
       "source": "NVD CVE",
       "description": "National Vulnerability Database (NIST)",
-      "total": 452485,
+      "total": 452669,
       "items": [
         {
           "id": "CVE-1999-0095",
@@ -474,7 +474,7 @@
           "vector": ""
         }
       ],
-      "last_updated": "2026-12-22T17:41:49.273589+00:00",
+      "last_updated": "2026-12-22T22:26:27.369040+00:00",
       "status": "ok"
     },
     "otx": {
@@ -482,14 +482,14 @@
       "status": "skipped",
       "reason": "Add OTX_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-22T17:41:49.273654+00:00"
+      "last_updated": "2026-12-22T22:26:27.369126+00:00"
     },
     "virustotal": {
       "source": "VirusTotal",
       "status": "skipped",
       "reason": "Add VT_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-22T17:41:49.273659+00:00"
+      "last_updated": "2026-12-22T22:26:27.369132+00:00"
     }
   }
 }
