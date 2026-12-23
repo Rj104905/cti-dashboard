@@ -1,11 +1,51 @@
 {
-  "generated_at": "2026-12-23T16:31:07.117109+00:00",
+  "generated_at": "2026-12-23T21:32:40.848313+00:00",
   "sources": {
     "cisa_kev": {
       "source": "CISA KEV",
       "description": "Known Exploited Vulnerabilities Catalog",
-      "count": 1863,
+      "count": 1867,
       "items": [
+        {
+          "id": "CVE-2026-156442",
+          "vendor": "Quantum",
+          "product": "CatDV",
+          "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+          "date_added": "2026-12-23",
+          "due_date": "2026-12-26",
+          "description": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-156441",
+          "vendor": "Quantum",
+          "product": "CatDV",
+          "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+          "date_added": "2026-12-23",
+          "due_date": "2026-12-26",
+          "description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access ",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-125615",
+          "vendor": "Six Apart",
+          "product": "Movable Type",
+          "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+          "date_added": "2026-12-23",
+          "due_date": "2026-12-26",
+          "description": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-144980",
+          "vendor": "Six Apart",
+          "product": "Movable Type",
+          "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+          "date_added": "2026-12-23",
+          "due_date": "2026-12-26",
+          "description": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
         {
           "id": "CVE-2026-138442",
           "vendor": "ServiceNow",
@@ -215,49 +255,9 @@
           "due_date": "2026-12-19",
           "description": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
           "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-58072",
-          "vendor": "Veeam",
-          "product": "Service Provider Console",
-          "name": "Veeam Service Provider Console Path Traversal Vulnerability",
-          "date_added": "2026-12-16",
-          "due_date": "2026-12-19",
-          "description": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-58073",
-          "vendor": "Veeam",
-          "product": "Service Provider Console",
-          "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-          "date_added": "2026-12-16",
-          "due_date": "2026-12-19",
-          "description": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent\u2019s credentials.",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-41225",
-          "vendor": "F5",
-          "product": "BIG-IP",
-          "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-          "date_added": "2026-12-16",
-          "due_date": "2026-12-19",
-          "description": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2025-54249",
-          "vendor": "Adobe",
-          "product": "Experience Manager",
-          "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-          "date_added": "2026-12-16",
-          "due_date": "2026-12-30",
-          "description": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
         }
       ],
-      "last_updated": "2026-12-23T16:31:07.286178+00:00",
+      "last_updated": "2026-12-23T21:32:40.973804+00:00",
       "status": "ok"
     },
     "urlhaus": {
@@ -265,33 +265,33 @@
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://urlhaus-api.abuse.ch/v1/urls/recent/",
       "items": [],
-      "last_updated": "2026-12-23T16:31:07.807017+00:00"
+      "last_updated": "2026-12-23T21:32:41.397407+00:00"
     },
     "malwarebazaar": {
       "source": "MalwareBazaar",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://mb-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-23T16:31:08.422860+00:00"
+      "last_updated": "2026-12-23T21:32:41.731814+00:00"
     },
     "threatfox": {
       "source": "ThreatFox",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://threatfox-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-23T16:31:08.647058+00:00"
+      "last_updated": "2026-12-23T21:32:42.000687+00:00"
     },
     "feodo": {
       "source": "Feodo Tracker",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://feodotracker.abuse.ch/downloads/ipblocklist_aggressive.json",
       "items": [],
-      "last_updated": "2026-12-23T16:31:08.854335+00:00"
+      "last_updated": "2026-12-23T21:32:42.179008+00:00"
     },
     "nvd": {
       "source": "NVD CVE",
       "description": "National Vulnerability Database (NIST)",
-      "total": 453224,
+      "total": 453416,
       "items": [
         {
           "id": "CVE-1999-0095",
@@ -474,7 +474,7 @@
           "vector": ""
         }
       ],
-      "last_updated": "2026-12-23T16:31:09.102366+00:00",
+      "last_updated": "2026-12-23T21:32:42.306629+00:00",
       "status": "ok"
     },
     "otx": {
@@ -482,14 +482,14 @@
       "status": "skipped",
       "reason": "Add OTX_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-23T16:31:09.102460+00:00"
+      "last_updated": "2026-12-23T21:32:42.306694+00:00"
     },
     "virustotal": {
       "source": "VirusTotal",
       "status": "skipped",
       "reason": "Add VT_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-23T16:31:09.102467+00:00"
+      "last_updated": "2026-12-23T21:32:42.306699+00:00"
     }
   }
 }
