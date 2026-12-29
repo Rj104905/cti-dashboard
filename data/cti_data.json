@@ -1,11 +1,51 @@
 {
-  "generated_at": "2026-12-29T16:50:48.817133+00:00",
+  "generated_at": "2026-12-29T22:29:54.377398+00:00",
   "sources": {
     "cisa_kev": {
       "source": "CISA KEV",
       "description": "Known Exploited Vulnerabilities Catalog",
-      "count": 1870,
+      "count": 1874,
       "items": [
+        {
+          "id": "CVE-2026-161211",
+          "vendor": "Validator",
+          "product": "Nu.Validator",
+          "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+          "date_added": "2026-12-29",
+          "due_date": "2027-01-01",
+          "description": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command executio",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-52728",
+          "vendor": "pluginsGLPI",
+          "product": "GenericObject",
+          "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+          "date_added": "2026-12-29",
+          "due_date": "2027-01-01",
+          "description": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leadi",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2020-15175",
+          "vendor": "GLPI Project / Teclib",
+          "product": "GLPI",
+          "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+          "date_added": "2026-12-29",
+          "due_date": "2027-01-01",
+          "description": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files dir",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-149358",
+          "vendor": "CAREL",
+          "product": "boss Supervisors",
+          "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+          "date_added": "2026-12-29",
+          "due_date": "2027-01-01",
+          "description": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide adm",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
         {
           "id": "CVE-2026-152654",
           "vendor": "SonicWall",
@@ -215,49 +255,9 @@
           "due_date": "2026-12-20",
           "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and ",
           "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-133146",
-          "vendor": "Ping Identity",
-          "product": "PingAM",
-          "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-          "date_added": "2026-12-17",
-          "due_date": "2026-12-20",
-          "description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2022-32793",
-          "vendor": "Apple",
-          "product": "Multiple Products",
-          "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-          "date_added": "2026-12-16",
-          "due_date": "2026-12-19",
-          "description": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2022-26771",
-          "vendor": "Apple",
-          "product": "Multiple Products",
-          "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-          "date_added": "2026-12-16",
-          "due_date": "2026-12-19",
-          "description": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2024-3157",
-          "vendor": "Google",
-          "product": "Chromium",
-          "name": "Google Chromium Out-of-Bounds Write Vulnerability",
-          "date_added": "2026-12-16",
-          "due_date": "2026-12-30",
-          "description": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
         }
       ],
-      "last_updated": "2026-12-29T16:50:48.978677+00:00",
+      "last_updated": "2026-12-29T22:29:54.499305+00:00",
       "status": "ok"
     },
     "urlhaus": {
@@ -265,33 +265,33 @@
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://urlhaus-api.abuse.ch/v1/urls/recent/",
       "items": [],
-      "last_updated": "2026-12-29T16:50:49.550360+00:00"
+      "last_updated": "2026-12-29T22:29:55.207330+00:00"
     },
     "malwarebazaar": {
       "source": "MalwareBazaar",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://mb-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-29T16:50:49.964198+00:00"
+      "last_updated": "2026-12-29T22:29:55.698024+00:00"
     },
     "threatfox": {
       "source": "ThreatFox",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://threatfox-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-29T16:50:50.203770+00:00"
+      "last_updated": "2026-12-29T22:29:56.068505+00:00"
     },
     "feodo": {
       "source": "Feodo Tracker",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://feodotracker.abuse.ch/downloads/ipblocklist_aggressive.json",
       "items": [],
-      "last_updated": "2026-12-29T16:50:50.365916+00:00"
+      "last_updated": "2026-12-29T22:29:56.299310+00:00"
     },
     "nvd": {
       "source": "NVD CVE",
       "description": "National Vulnerability Database (NIST)",
-      "total": 455728,
+      "total": 456025,
       "items": [
         {
           "id": "CVE-1999-0095",
@@ -474,7 +474,7 @@
           "vector": ""
         }
       ],
-      "last_updated": "2026-12-29T16:50:50.450698+00:00",
+      "last_updated": "2026-12-29T22:29:56.554681+00:00",
       "status": "ok"
     },
     "otx": {
@@ -482,14 +482,14 @@
       "status": "skipped",
       "reason": "Add OTX_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-29T16:50:50.450774+00:00"
+      "last_updated": "2026-12-29T22:29:56.554730+00:00"
     },
     "virustotal": {
       "source": "VirusTotal",
       "status": "skipped",
       "reason": "Add VT_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-29T16:50:50.450778+00:00"
+      "last_updated": "2026-12-29T22:29:56.554734+00:00"
     }
   }
 }
