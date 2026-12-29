@@ -1,11 +1,41 @@
 {
-  "generated_at": "2026-12-28T18:10:11.519104+00:00",
+  "generated_at": "2026-12-29T01:47:34.087299+00:00",
   "sources": {
     "cisa_kev": {
       "source": "CISA KEV",
       "description": "Known Exploited Vulnerabilities Catalog",
-      "count": 1867,
+      "count": 1870,
       "items": [
+        {
+          "id": "CVE-2026-152654",
+          "vendor": "SonicWall",
+          "product": "SMA1000 Appliances",
+          "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+          "date_added": "2026-12-28",
+          "due_date": "2026-12-31",
+          "description": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configurat",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-139968",
+          "vendor": "Six Apart",
+          "product": "Movable Type",
+          "name": "Six Apart Movable Type Code Injection Vulnerability",
+          "date_added": "2026-12-28",
+          "due_date": "2026-12-31",
+          "description": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-155261",
+          "vendor": "Rocket Software",
+          "product": "Rocket Terminal Emulator",
+          "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+          "date_added": "2026-12-28",
+          "due_date": "2026-12-31",
+          "description": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP con",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
         {
           "id": "CVE-2026-156442",
           "vendor": "Quantum",
@@ -225,39 +255,9 @@
           "due_date": "2026-12-30",
           "description": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could",
           "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-120017",
-          "vendor": "SAP",
-          "product": "NetWeaver AS ABAP and ABAP Platform",
-          "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-          "date_added": "2026-12-16",
-          "due_date": "2026-12-19",
-          "description": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including pr",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2025-29927",
-          "vendor": "Vercel",
-          "product": "Next.js",
-          "name": "Vercel Next.js Improper Authorization Vulnerability",
-          "date_added": "2026-12-16",
-          "due_date": "2026-12-19",
-          "description": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected applicati",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-86934",
-          "vendor": "Claris",
-          "product": "FileMaker Server",
-          "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-          "date_added": "2026-12-16",
-          "due_date": "2026-12-19",
-          "description": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
         }
       ],
-      "last_updated": "2026-12-28T18:10:11.641544+00:00",
+      "last_updated": "2026-12-29T01:47:34.207145+00:00",
       "status": "ok"
     },
     "urlhaus": {
@@ -265,33 +265,33 @@
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://urlhaus-api.abuse.ch/v1/urls/recent/",
       "items": [],
-      "last_updated": "2026-12-28T18:10:12.338144+00:00"
+      "last_updated": "2026-12-29T01:47:34.633286+00:00"
     },
     "malwarebazaar": {
       "source": "MalwareBazaar",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://mb-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-28T18:10:12.632352+00:00"
+      "last_updated": "2026-12-29T01:47:34.972355+00:00"
     },
     "threatfox": {
       "source": "ThreatFox",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://threatfox-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-28T18:10:12.849382+00:00"
+      "last_updated": "2026-12-29T01:47:35.226569+00:00"
     },
     "feodo": {
       "source": "Feodo Tracker",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://feodotracker.abuse.ch/downloads/ipblocklist_aggressive.json",
       "items": [],
-      "last_updated": "2026-12-28T18:10:13.013246+00:00"
+      "last_updated": "2026-12-29T01:47:35.394985+00:00"
     },
     "nvd": {
       "source": "NVD CVE",
       "description": "National Vulnerability Database (NIST)",
-      "total": 454961,
+      "total": 455171,
       "items": [
         {
           "id": "CVE-1999-0095",
@@ -474,7 +474,7 @@
           "vector": ""
         }
       ],
-      "last_updated": "2026-12-28T18:10:13.174000+00:00",
+      "last_updated": "2026-12-29T01:47:35.482128+00:00",
       "status": "ok"
     },
     "otx": {
@@ -482,14 +482,14 @@
       "status": "skipped",
       "reason": "Add OTX_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-28T18:10:13.174060+00:00"
+      "last_updated": "2026-12-29T01:47:35.482193+00:00"
     },
     "virustotal": {
       "source": "VirusTotal",
       "status": "skipped",
       "reason": "Add VT_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-28T18:10:13.174064+00:00"
+      "last_updated": "2026-12-29T01:47:35.482197+00:00"
     }
   }
 }
