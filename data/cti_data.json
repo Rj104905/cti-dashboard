@@ -1,11 +1,91 @@
 {
-  "generated_at": "2026-12-30T10:01:22.491991+00:00",
+  "generated_at": "2026-12-30T17:38:38.433866+00:00",
   "sources": {
     "cisa_kev": {
       "source": "CISA KEV",
       "description": "Known Exploited Vulnerabilities Catalog",
-      "count": 1874,
+      "count": 1882,
       "items": [
+        {
+          "id": "CVE-2026-107105",
+          "vendor": "Trellix",
+          "product": "Trellix HX Console",
+          "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+          "date_added": "2026-12-30",
+          "due_date": "2027-01-02",
+          "description": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorizatio",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-149566",
+          "vendor": "Broadcom",
+          "product": "VMware vCenter",
+          "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+          "date_added": "2026-12-30",
+          "due_date": "2027-01-02",
+          "description": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-13403",
+          "vendor": "Trellix",
+          "product": "Trellix HX Console",
+          "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+          "date_added": "2026-12-30",
+          "due_date": "2027-01-02",
+          "description": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitr",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-107101",
+          "vendor": "Trellix",
+          "product": "Trellix HX Console",
+          "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+          "date_added": "2026-12-30",
+          "due_date": "2027-01-02",
+          "description": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected inform",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-94182",
+          "vendor": "PaperCut",
+          "product": "PaperCut NG/MF",
+          "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+          "date_added": "2026-12-30",
+          "due_date": "2027-01-02",
+          "description": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-160616",
+          "vendor": "PaperCut",
+          "product": "PaperCut NG/MF",
+          "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+          "date_added": "2026-12-30",
+          "due_date": "2027-01-13",
+          "description": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-160618",
+          "vendor": "PaperCut",
+          "product": "NG/MF",
+          "name": "PaperCut MF External Control of File Name or Path Vulnerability",
+          "date_added": "2026-12-30",
+          "due_date": "2027-01-13",
+          "description": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
+        {
+          "id": "CVE-2026-160619",
+          "vendor": "PaperCut",
+          "product": "MF",
+          "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+          "date_added": "2026-12-30",
+          "due_date": "2027-01-02",
+          "description": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
         {
           "id": "CVE-2026-161211",
           "vendor": "Validator",
@@ -175,89 +255,9 @@
           "due_date": "2026-12-21",
           "description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedd",
           "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-146868",
-          "vendor": "Mitel",
-          "product": "MiCollab and MiVoice",
-          "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-          "date_added": "2026-12-18",
-          "due_date": "2026-12-21",
-          "description": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a s",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-146859",
-          "vendor": "Mitel",
-          "product": "MiCollab",
-          "name": "Mitel MiCollab OS Command Injection Vulnerability",
-          "date_added": "2026-12-18",
-          "due_date": "2026-12-21",
-          "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context o",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-146857",
-          "vendor": "Mitel",
-          "product": "MiCollab",
-          "name": "Mitel MiCollab SQL Injection Vulnerability",
-          "date_added": "2026-12-18",
-          "due_date": "2026-12-21",
-          "description": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient inpu",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-155117",
-          "vendor": "Mitel",
-          "product": "MiCollab",
-          "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
-          "date_added": "2026-12-18",
-          "due_date": "2026-12-21",
-          "description": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of exte",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-155111",
-          "vendor": "Mitel",
-          "product": "MiCollab",
-          "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-          "date_added": "2026-12-18",
-          "due_date": "2026-12-21",
-          "description": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an ins",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-155112",
-          "vendor": "Mitel",
-          "product": "MiCollab",
-          "name": "Mitel MiCollab OS Command Injection Vulnerability",
-          "date_added": "2026-12-18",
-          "due_date": "2026-12-21",
-          "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient param",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-151754",
-          "vendor": "Barracuda Networks",
-          "product": "Email Security Gateway (ESG)",
-          "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-          "date_added": "2026-12-17",
-          "due_date": "2026-12-20",
-          "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result i",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-154269",
-          "vendor": "Drupal",
-          "product": "Core",
-          "name": "Drupal Core Missing Authorization Vulnerability",
-          "date_added": "2026-12-17",
-          "due_date": "2026-12-20",
-          "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and ",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
         }
       ],
-      "last_updated": "2026-12-30T10:01:22.619885+00:00",
+      "last_updated": "2026-12-30T17:38:38.559259+00:00",
       "status": "ok"
     },
     "urlhaus": {
@@ -265,33 +265,33 @@
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://urlhaus-api.abuse.ch/v1/urls/recent/",
       "items": [],
-      "last_updated": "2026-12-30T10:01:23.189406+00:00"
+      "last_updated": "2026-12-30T17:38:39.416670+00:00"
     },
     "malwarebazaar": {
       "source": "MalwareBazaar",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://mb-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-30T10:01:23.399992+00:00"
+      "last_updated": "2026-12-30T17:38:39.911059+00:00"
     },
     "threatfox": {
       "source": "ThreatFox",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://threatfox-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-30T10:01:23.903615+00:00"
+      "last_updated": "2026-12-30T17:38:40.282146+00:00"
     },
     "feodo": {
       "source": "Feodo Tracker",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://feodotracker.abuse.ch/downloads/ipblocklist_aggressive.json",
       "items": [],
-      "last_updated": "2026-12-30T10:01:24.096508+00:00"
+      "last_updated": "2026-12-30T17:38:40.545629+00:00"
     },
     "nvd": {
       "source": "NVD CVE",
       "description": "National Vulnerability Database (NIST)",
-      "total": 456254,
+      "total": 456454,
       "items": [
         {
           "id": "CVE-1999-0095",
@@ -474,7 +474,7 @@
           "vector": ""
         }
       ],
-      "last_updated": "2026-12-30T10:01:24.424310+00:00",
+      "last_updated": "2026-12-30T17:38:40.811357+00:00",
       "status": "ok"
     },
     "otx": {
@@ -482,14 +482,14 @@
       "status": "skipped",
       "reason": "Add OTX_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-30T10:01:24.424381+00:00"
+      "last_updated": "2026-12-30T17:38:40.811442+00:00"
     },
     "virustotal": {
       "source": "VirusTotal",
       "status": "skipped",
       "reason": "Add VT_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-30T10:01:24.424386+00:00"
+      "last_updated": "2026-12-30T17:38:40.811447+00:00"
     }
   }
 }
