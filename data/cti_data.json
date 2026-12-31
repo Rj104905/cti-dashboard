@@ -1,11 +1,21 @@
 {
-  "generated_at": "2026-12-31T11:20:11.626483+00:00",
+  "generated_at": "2026-12-31T18:53:58.486277+00:00",
   "sources": {
     "cisa_kev": {
       "source": "CISA KEV",
       "description": "Known Exploited Vulnerabilities Catalog",
-      "count": 1882,
+      "count": 1883,
       "items": [
+        {
+          "id": "CVE-2026-160777",
+          "vendor": "Halo Service Solutions",
+          "product": "HaloPSA",
+          "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+          "date_added": "2026-12-31",
+          "due_date": "2027-01-03",
+          "description": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-",
+          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
+        },
         {
           "id": "CVE-2026-107105",
           "vendor": "Trellix",
@@ -245,19 +255,9 @@
           "due_date": "2026-12-21",
           "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
           "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
-        },
-        {
-          "id": "CVE-2026-146879",
-          "vendor": "Mitel",
-          "product": "MiCollab",
-          "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-          "date_added": "2026-12-18",
-          "due_date": "2026-12-21",
-          "description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedd",
-          "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage"
         }
       ],
-      "last_updated": "2026-12-31T11:20:11.695623+00:00",
+      "last_updated": "2026-12-31T18:53:58.609553+00:00",
       "status": "ok"
     },
     "urlhaus": {
@@ -265,33 +265,33 @@
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://urlhaus-api.abuse.ch/v1/urls/recent/",
       "items": [],
-      "last_updated": "2026-12-31T11:20:12.046767+00:00"
+      "last_updated": "2026-12-31T18:53:59.067574+00:00"
     },
     "malwarebazaar": {
       "source": "MalwareBazaar",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://mb-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-31T11:20:12.402609+00:00"
+      "last_updated": "2026-12-31T18:53:59.533993+00:00"
     },
     "threatfox": {
       "source": "ThreatFox",
       "status": "error",
       "error": "401 Client Error: Unauthorized for url: https://threatfox-api.abuse.ch/api/v1/",
       "items": [],
-      "last_updated": "2026-12-31T11:20:12.547515+00:00"
+      "last_updated": "2026-12-31T18:54:00.019566+00:00"
     },
     "feodo": {
       "source": "Feodo Tracker",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://feodotracker.abuse.ch/downloads/ipblocklist_aggressive.json",
       "items": [],
-      "last_updated": "2026-12-31T11:20:12.654846+00:00"
+      "last_updated": "2026-12-31T18:54:00.226430+00:00"
     },
     "nvd": {
       "source": "NVD CVE",
       "description": "National Vulnerability Database (NIST)",
-      "total": 456769,
+      "total": 456984,
       "items": [
         {
           "id": "CVE-1999-0095",
@@ -474,7 +474,7 @@
           "vector": ""
         }
       ],
-      "last_updated": "2026-12-31T11:20:12.714188+00:00",
+      "last_updated": "2026-12-31T18:54:00.527100+00:00",
       "status": "ok"
     },
     "otx": {
@@ -482,14 +482,14 @@
       "status": "skipped",
       "reason": "Add OTX_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-31T11:20:12.714267+00:00"
+      "last_updated": "2026-12-31T18:54:00.527183+00:00"
     },
     "virustotal": {
       "source": "VirusTotal",
       "status": "skipped",
       "reason": "Add VT_API_KEY to GitHub Secrets to enable",
       "items": [],
-      "last_updated": "2026-12-31T11:20:12.714272+00:00"
+      "last_updated": "2026-12-31T18:54:00.527188+00:00"
     }
   }
 }
